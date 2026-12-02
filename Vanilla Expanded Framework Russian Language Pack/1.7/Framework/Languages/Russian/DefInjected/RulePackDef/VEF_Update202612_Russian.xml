@@ -1,10 +1,21 @@
 <?xml version='1.0' encoding='utf-8'?>
 <LanguageData>
-  <VEF_DamageEvent_Charge.rulePack.rulesStrings.0>damage_source-&gt;[charging] животное [crushed]</VEF_DamageEvent_Charge.rulePack.rulesStrings.0>
-  <VEF_DamageEvent_Charge.rulePack.rulesStrings.1>destroyed_present(p=3)-&gt;оторвав</VEF_DamageEvent_Charge.rulePack.rulesStrings.1>
-  <VEF_DamageEvent_Charge.rulePack.rulesStrings.2>charging-&gt;разогнавшееся</VEF_DamageEvent_Charge.rulePack.rulesStrings.2>
-  <VEF_DamageEvent_Charge.rulePack.rulesStrings.3>charging-&gt;пробегавшее мимо</VEF_DamageEvent_Charge.rulePack.rulesStrings.3>
-  <VEF_DamageEvent_Charge.rulePack.rulesStrings.4>crushed(p=8)-&gt;раздавило</VEF_DamageEvent_Charge.rulePack.rulesStrings.4>
-  <VEF_DamageEvent_Charge.rulePack.rulesStrings.5>crushed-&gt;размозжило</VEF_DamageEvent_Charge.rulePack.rulesStrings.5>
-  <VEF_DamageEvent_Charge.rulePack.rulesStrings.6>crushed-&gt;расплющило</VEF_DamageEvent_Charge.rulePack.rulesStrings.6>
+  <VEF_DamageEvent_Charge.rulePack.rulesStrings>
+    <li>damageSource-&gt;[charging] животное [crushed] жертву</li>
+    <li>destroyed_participle(recipient_part_destroyed_count==1,priority=10,p=3)-&gt;Оторванная часть тела</li>
+    <li>charging-&gt;разогнавшееся</li>
+    <li>charging-&gt;пробегающее мимо</li>
+    <li>crushed(p=8)-&gt;сминает</li>
+    <li>crushed-&gt;таранит</li>
+    <li>crushed-&gt;расплющивает</li>
+    <li>destroyed_participle(recipient_part_destroyed_count&gt;1,priority=10,p=3)-&gt;Оторванные части тела</li>
+    <li>destroyed_participle(recipient_part_destroyed_count==1,priority=10)-&gt;Утраченная часть тела</li>
+    <li>destroyed_participle(recipient_part_destroyed_count&gt;1,priority=10)-&gt;Утраченные части тела</li>
+    <li>damaged_participle(recipient_part_damaged_count==1,priority=10)-&gt;Повреждённая часть тела</li>
+    <li>damaged_participle(recipient_part_damaged_count&gt;1,priority=10)-&gt;Повреждённые части тела</li>
+    <li>r_logentry(recipient_part_destroyed_count==0,recipient_part_damaged_count==0,priority=10)-&gt;[damageSource] ([RECIPIENT_nameDef]).</li>
+    <li>r_logentry(recipient_part_destroyed_count==0,recipient_part_damaged_count!=0,priority=10)-&gt;[damageSource] ([RECIPIENT_nameDef]). [damaged_participle] — [damaged_targets].</li>
+    <li>r_logentry(recipient_part_destroyed_count!=0,recipient_part_damaged_count==0,priority=10)-&gt;[damageSource] ([RECIPIENT_nameDef]). [destroyed_participle] — [destroyed_targets].</li>
+    <li>r_logentry(recipient_part_destroyed_count!=0,recipient_part_damaged_count!=0,priority=10)-&gt;[damageSource] ([RECIPIENT_nameDef]). [destroyed_participle] — [destroyed_targets]. [damaged_participle] — [damaged_targets].</li>
+  </VEF_DamageEvent_Charge.rulePack.rulesStrings>
 </LanguageData>
