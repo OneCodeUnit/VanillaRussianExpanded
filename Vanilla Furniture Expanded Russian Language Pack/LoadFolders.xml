@@ -66,6 +66,7 @@
   <v1.7>
     <li>/</li>
 	<li IfModActive="VanillaExpanded.VFECore">1.6/Main</li>
+	<li IfModActive="VanillaExpanded.VFECore" IfModNotActive="Ludeon.RimWorld.Royalty">1.7/MainWithoutRoyalty</li>
     <li IfModActive="VanillaExpanded.VFEArchitect">1.6/Architect</li>
     <li IfModActive="VanillaExpanded.VFEPower">1.6/Power</li>
     <li IfModActive="VanillaExpanded.VFESpacer">1.6/Spacer</li>
