@@ -10,21 +10,11 @@
     <li>crushed->squashed</li>
   -->
   <VEF_DamageEvent_Charge.rulePack.rulesStrings>
-    <li>damageSource->[charging] животное [crushed] жертву</li>
-    <li>destroyed_participle(recipient_part_destroyed_count==1,priority=10,p=3)->Оторванная часть тела</li>
+    <li>damageSource->[charging] животное [crushed]</li>
     <li>charging->разогнавшееся</li>
-    <li>charging->пробегающее мимо</li>
-    <li>crushed(p=8)->сминает</li>
-    <li>crushed->таранит</li>
-    <li>crushed->расплющивает</li>
-    <li>destroyed_participle(recipient_part_destroyed_count&gt;1,priority=10,p=3)->Оторванные части тела</li>
-    <li>destroyed_participle(recipient_part_destroyed_count==1,priority=10)->Утраченная часть тела</li>
-    <li>destroyed_participle(recipient_part_destroyed_count&gt;1,priority=10)->Утраченные части тела</li>
-    <li>damaged_participle(recipient_part_damaged_count==1,priority=10)->Повреждённая часть тела</li>
-    <li>damaged_participle(recipient_part_damaged_count&gt;1,priority=10)->Повреждённые части тела</li>
-    <li>r_logentry(recipient_part_destroyed_count==0,recipient_part_damaged_count==0,priority=10)->[damageSource] ([RECIPIENT_nameDef]).</li>
-    <li>r_logentry(recipient_part_destroyed_count==0,recipient_part_damaged_count!=0,priority=10)->[damageSource] ([RECIPIENT_nameDef]). [damaged_participle] — [damaged_targets].</li>
-    <li>r_logentry(recipient_part_destroyed_count!=0,recipient_part_damaged_count==0,priority=10)->[damageSource] ([RECIPIENT_nameDef]). [destroyed_participle] — [destroyed_targets].</li>
-    <li>r_logentry(recipient_part_destroyed_count!=0,recipient_part_damaged_count!=0,priority=10)->[damageSource] ([RECIPIENT_nameDef]). [destroyed_participle] — [destroyed_targets]. [damaged_participle] — [damaged_targets].</li>
+    <li>charging->несущееся</li>
+    <li>crushed(p=8)->врезается в</li>
+    <li>crushed->налетает на</li>
+    <li>crushed->сминает</li>
   </VEF_DamageEvent_Charge.rulePack.rulesStrings>
 </LanguageData>
